@@ -2787,7 +2787,12 @@ p a,
 
     .footer__bottom {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__legal {
+        justify-content: center;
     }
 
     .legal-dialog__body,
